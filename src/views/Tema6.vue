@@ -267,7 +267,7 @@
           .tarjeta.bg-white.p-4
             TarjetaAudio.color-acento-botones.mb-2.p-3(
             texto="Pódcast: Cómo construir una propuesta comercial que genere valor"
-            :audio="require_src('@/assets/curso/temas/t6/podcast.svg')"
+            :audio="require_src('@/assets/curso/temas/t6/podcast.mp3')"
         )
             .indicador--click(v-if="mostrarIndicadorTarjetaAudio")
             p.mb-0 Le invitamos a explorar el pódcast, un recurso educativo para fortalecer sus conocimientos sobre la elaboración de propuestas comerciales efectivas, la comunicación de beneficios y las relaciones con los clientes.
