@@ -179,7 +179,7 @@
                 td $1.500.000
                 td $1.500.000
               tr
-                td.text-izq Total, ilustrativo
+                td.text-izq Total ilustrativo
                 td
                 td
                 td $51.500.000
