@@ -705,7 +705,7 @@ export default {
       mensaje_final_aprobado:
         'Ha superado la actividad y evidencia apropiación de los conceptos relacionados con la propuesta comercial, la gestión del portafolio y la negociación comercial.',
       mensaje_final_reprobado:
-        'No ha superado la actividad. Se recomienda revisar nuevamente el componente formativo Propuesta comercial de un producto o servicio e intentar la actividad didáctica.s',
+        'No ha superado la actividad. Se recomienda revisar nuevamente el componente formativo Propuesta comercial de un producto o servicio e intentar la actividad didáctica.',
     },
   }),
 }

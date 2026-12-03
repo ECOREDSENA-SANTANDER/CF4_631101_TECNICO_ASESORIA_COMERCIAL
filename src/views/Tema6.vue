@@ -194,7 +194,7 @@
           .col-lg-2.mb-3.col-4.col-md-3
             img(src='@/assets/curso/temas/t6/img06.svg', alt='')
           .col-lg-10
-            p Valores hipotéticos expresados en pesos colombianos. No constituyen una cotización real ni especifican el tratamiento de impuestos. La propuesta también establece las especificaciones de los equipos, la fecha de entrega, las condiciones de pago, las garantías aplicables y la vigencia de la oferta.
+            p Nota. Valores hipotéticos expresados en pesos colombianos. No constituyen una cotización real ni especifican el tratamiento de impuestos. La propuesta también establece las especificaciones de los equipos, la fecha de entrega, las condiciones de pago, las garantías aplicables y la vigencia de la oferta.
         p Este ejemplo permite comprender que la propuesta comercial integra información técnica, económica y operativa, con el propósito de facilitar la evaluación de la oferta y proporcionar una base para la negociación.
 
     separador
@@ -257,7 +257,8 @@
       .col-lg-6.p-0
         img.w-100.h-100.d-block.object-fit-cover(src='@/assets/curso/temas/t6/img07.svg', alt='')
       .col-lg-6.p-4
-        p.mb-0 En el entorno productivo de la confección, la documentación técnica constituye uno de los pilares que sostienen la organización y la calidad de los procesos. Dentro de esta documentación, la ficha técnica ocupa un lugar central, ya que concentra en un solo instrumento la información necesaria para que cada etapa de la cadena productiva se ejecute con precisión y coherencia. Comprender su definición, sus tipos y las características que debe reunir permite al diseñador no solo elaborarla correctamente, sino también interpretarla y aplicarla con criterio en diferentes contextos del sector
+        p Por ejemplo, durante la presentación de una propuesta para adquirir computadores, el asesor puede explicar cómo las especificaciones técnicas responden a las actividades de formación, justificar el costo de los equipos y aclarar las condiciones de instalación y soporte. 
+        p.mb-0 Una presentación adecuada no busca únicamente persuadir al cliente, sino proporcionar información suficiente para que pueda evaluar la oferta y tomar una decisión fundamentada. 
 
 
     img(src='@/assets/curso/temas/t6/podcast.svg', alt='')
@@ -266,7 +267,7 @@
         .tarjeta.clr--pink.p-4.rounded-0.h-100.color-primario
           .tarjeta.bg-white.p-4
             TarjetaAudio.color-acento-botones.mb-2.p-3(
-            texto="Pódcast: Cómo construir una propuesta comercial que genere valor"
+            texto="Pódcast. Cómo construir una propuesta comercial que genere valor"
             :audio="require_src('@/assets/curso/temas/t6/podcast.mp3')"
         )
             .indicador--click(v-if="mostrarIndicadorTarjetaAudio")

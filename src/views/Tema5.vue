@@ -143,7 +143,7 @@
         .tarjeta.bg3.h-100
           .p-4.text-center
             h4 La negociación distributiva
-            p Enfoque competitivo en el que las partes buscan obtener el mayor beneficio de recursos limitados, bajo el principio de ganar - perder.
+            p Enfoque competitivo en el que las partes buscan obtener el mayor beneficio de recursos limitados, bajo el principio de ganar-perder.
 
       .col-lg-6.mb-3      
         .tarjeta.bg4
@@ -204,7 +204,7 @@
       .col-lg-3.mb-3
         .tarjeta.bg7.h-100
           .p-3.text-center.text-white
-            p.mb-0 Concentrarse en los intereses y no únicamente en las posiciones.
+            p.mb-0 Generar opciones de beneficio mutuo. 
       .col-lg-3.mb-3
         .tarjeta.bg7.h-100
           .p-3.text-center.text-white

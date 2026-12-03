@@ -2,7 +2,7 @@ export default {
   global: {
     Name: 'Propuesta comercial de un producto o servicio',
     Description:
-      'Una propuesta comercial es un documento que presenta al cliente información detallada sobre un producto o servicio, incluyendo sus beneficios, alcance, plazos de entrega y condiciones de pago. <br><br>En este componente se abordan sus principales aspectos que debe tener este documento: identificación de necesidades, descripción del producto o servicio, condiciones comerciales y formas de presentación. Asimismo, se incluyen técnicas de negociación y herramientas para comunicar y sustentar eficazmente la propuesta ante el cliente.',
+      'Una propuesta comercial es un documento que presenta al cliente información detallada sobre un producto o servicio, incluyendo sus beneficios, alcance, plazos de entrega y condiciones de pago. <br><br>En este componente se abordan los principales aspectos que debe tener este documento: identificación de necesidades, descripción del producto o servicio, condiciones comerciales y formas de presentación. Asimismo, se incluyen técnicas de negociación y herramientas para comunicar y sustentar eficazmente la propuesta ante el cliente.',
     imagenBannerPrincipal: '@/assets/curso/portada/banner-principal.png',
     fondoBannerPrincipal: '@/assets/curso/portada/fondo-banner-principal.png',
     imagenesDecorativasBanner: [
@@ -394,7 +394,7 @@ export default {
         {
           nombre: 'Paolo Andrés Cantillo Largo',
           cargo: 'Experto temático',
-          centro: 'Centro de comercio - Regional Antioquia',
+          centro: 'Centro de Comercio - Regional Antioquia',
         },
         {
           nombre: 'Sandra Paola Morales Páez',
@@ -412,12 +412,12 @@ export default {
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: 'Leonardo Castellanos Rodriguez',
+          nombre: 'Leonardo Castellanos Rodríguez',
           cargo: 'Desarrollador <em>full stack</em>',
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: 'Maria Alejandra Vera Briceño',
+          nombre: 'María Alejandra Vera Briceño',
           cargo: 'Animadora y productora multimedia',
           centro: 'Centro Agroturístico - Regional Santander',
         },
@@ -427,7 +427,7 @@ export default {
       titulo: 'VALIDACIÓN RECURSO EDUCATIVO DIGITAL',
       autores: [
         {
-          nombre: 'Laura Paola Gelvez Manosalva',
+          nombre: 'Yineth Ibette Gonzalez Quintero',
           cargo: 'Validadora y vinculadora de recursos educativos digitales',
           centro: 'Centro Agroturístico - Regional Santander',
         },

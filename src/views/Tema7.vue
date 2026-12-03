@@ -211,7 +211,7 @@
         figure
           img(src='@/assets/curso/temas/t7/img06.png', alt='' style="width: 94%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 15px;")
       .col-lg-12 
-        figcaption  caption Nota. La aplicación de estas prácticas contribuye a reducir errores, optimizar los procesos de trabajo y fortalecer la imagen profesional de la empresa.
+        figcaption Nota. La aplicación de estas prácticas contribuye a reducir errores, optimizar los procesos de trabajo y fortalecer la imagen profesional de la empresa.
 
     
 

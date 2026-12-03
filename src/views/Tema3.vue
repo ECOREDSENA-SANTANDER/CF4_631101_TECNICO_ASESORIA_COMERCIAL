@@ -137,7 +137,7 @@
                 td.text-izq Jugos
               tr
                 td.text-izq 5
-                td.text-izq Categoría
+                td.text-izq Subfamilia
                 td.text-izq Jugos de fruta envasados
               tr
                 td.text-izq 6

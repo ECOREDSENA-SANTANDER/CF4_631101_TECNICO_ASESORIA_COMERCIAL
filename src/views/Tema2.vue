@@ -66,7 +66,7 @@
           .col-lg-6
             p.text-white.mb-0 Por ejemplo, una empresa que comercializa computadores no ofrece únicamente equipos con determinadas especificaciones técnicas. También puede proporcionar beneficios relacionados con productividad, conectividad, facilidad de uso y acompañamiento técnico.
 
-    p Por esta razón, el personal comercial debe conocer las características del producto y especialmente, comprender cómo estas se traducen en beneficios concretos para el cliente.
+    p Por esta razón, el personal comercial debe conocer las características del producto y, especialmente, comprender cómo estas se traducen en beneficios concretos para el cliente.
 
     separador
     #t_2_1.titulo-segundo.mb-5
@@ -170,7 +170,7 @@
           .col-lg-6.mb-3.col-md-8
             img(src='@/assets/curso/temas/t2/img03.png', alt='') 
           .col-lg-6
-            p.text-white.mb-0 Por ejemplo, en un servicio de alojamiento, el beneficio básico es disponer de un lugar para descansar; el producto genérico es la habitación; el producto esperado incluye limpieza y condiciones adecuadas; el producto aumentado puede incorporar desayuno o transporte; y el producto potencial contempla nuevas experiencias personalizadas
+            p.text-white.mb-0 Por ejemplo, en un servicio de alojamiento, el beneficio básico es disponer de un lugar para descansar; el producto genérico es la habitación; el producto esperado incluye limpieza y condiciones adecuadas; el producto aumentado puede incorporar desayuno o transporte; y el producto potencial contempla nuevas experiencias personalizadas.
 
     separador
     #t_2_2.titulo-segundo.mb-5(data-aos='fade-right')
@@ -294,7 +294,7 @@
       .col-lg-12
         img(src='@/assets/curso/temas/t2/img09.png', alt='')
     p El embalaje comprende los materiales, estructuras y procedimientos utilizados para proteger y agrupar productos durante las operaciones de almacenamiento, manipulación y transporte. Su finalidad principal es reducir los riesgos de deterioro, facilitar la movilización de mercancías y contribuir a que los productos lleguen a su destino en condiciones adecuadas.
-    p Según su función logística, pueden distinguirse tres niveles de protección y agrupación
+    p Según su función logística, pueden distinguirse tres niveles de protección y agrupación:
 
     .row.mb-3(data-aos='fade-right')
       .col-sm-6.col-lg-4.mb-4.mb-lg-0
@@ -328,6 +328,7 @@
     .cajon.color-secundario.p-4.mb-4
       p.mb-0 Por ejemplo, una empresa que comercializa productos de vidrio puede utilizar separadores, materiales amortiguadores y cajas resistentes para disminuir el riesgo de daños durante el transporte.
 
+    p El crecimiento del comercio electrónico ha incrementado la importancia del embalaje, debido a la necesidad de garantizar entregas seguras y reducir devoluciones por productos deteriorados. 
     separador
     #t_2_8.titulo-segundo.mb-4(data-aos='fade-right')
       h2 2.8  Portafolio de productos
